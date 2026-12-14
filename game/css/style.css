@@ -1,0 +1,54 @@
+/* style.css — a night-blue pass, warm lantern panel, ASCII that reads
+   at a glance even shrunk to a contact sheet. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b1020; color: #e8e4d8;
+  font-family: Georgia, "Times New Roman", serif;
+}
+main { display: flex; gap: 18px; padding: 16px; align-items: flex-start; }
+#map {
+  margin: 0; padding: 14px 16px; background: #101830;
+  border: 2px solid #3a4a7a; border-radius: 10px;
+  font-family: "DejaVu Sans Mono", Consolas, monospace;
+  font-size: 19px; line-height: 1.18; letter-spacing: 2px;
+  white-space: pre; user-select: none; cursor: pointer;
+}
+#map.night { background: #070b18; border-color: #6a4a8a; }
+#panel { width: 430px; font-size: 16.5px; line-height: 1.45; }
+#panel h1 {
+  margin: 0 0 4px; font-size: 34px; letter-spacing: 3px; color: #ffd98a;
+}
+#panel p { margin: 7px 0; }
+.tag { font-style: italic; color: #b9c4e8; }
+.seed b, .quest b { color: #ffd98a; }
+.return { color: #ff9d7a; }
+.clue { color: #a8e6b0; }
+.vitals { font-family: "DejaVu Sans Mono", monospace; font-size: 14.5px; }
+.gear { color: #ffe9b8; }
+.choice {
+  background: #1c2447; border-left: 4px solid #ffd98a;
+  padding: 8px 10px; border-radius: 4px;
+}
+.outcome {
+  background: #14301c; border: 2px solid #57b06a; border-radius: 8px;
+  padding: 10px 12px; font-weight: bold;
+}
+.log p { margin: 3px 0; color: #cfd6f2; font-size: 15px; }
+.controls { color: #8fa0cc; font-size: 14px; }
+.credits { color: #7787b5; font-size: 13px; font-style: italic; }
+
+/* terrain */
+.rock { color: #5a6a9a; } .trail { color: #9aa7c9; } .snow { color: #e8f0ff; }
+.scree { color: #c9b48a; } .ice { color: #9fe8ff; } .water { color: #4ab8ff; }
+.thorn { color: #7ac74f; } .pine { color: #3f9e5f; } .peak { color: #d8e2ff; }
+.gate { color: #ffd98a; font-weight: bold; } .brazier { color: #ff9d4a; font-weight: bold; }
+.shrine { color: #ffe98a; font-weight: bold; } .rubble { color: #a88a6a; }
+.quest { color: #ffdf5a; font-weight: bold; }
+/* actors and things */
+.player { color: #ffffff; background: #b8541e; font-weight: bold; border-radius: 2px; }
+.foe { color: #ff6a5a; font-weight: bold; } .foe-asleep { color: #b08a7a; }
+.guardian { color: #ff3a6a; font-weight: bold; }
+.stunned { opacity: 0.55; }
+.gear { color: #ffd98a; font-weight: bold; } .item { color: #c9e8a8; }
+.threatened { background: #5a1626; }
+.salt { outline: 1px dotted #e8e4d8; }
